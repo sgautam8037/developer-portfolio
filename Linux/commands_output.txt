@@ -1,0 +1,10 @@
+total 32
+drwxr-x--- 4 hp   hp   4096 Nov 22 13:11 .
+drwxr-xr-x 3 root root 4096 Nov 22 13:09 ..
+-rw------- 1 hp   hp     58 Dec  4 14:16 .bash_history
+-rw-r--r-- 1 hp   hp    220 Nov 22 13:09 .bash_logout
+-rw-r--r-- 1 hp   hp   3771 Nov 22 13:09 .bashrc
+drwxr-x--- 4 hp   hp   4096 Nov 22 13:10 .cache
+drwxr-x--- 3 hp   hp   4096 Nov 22 13:09 .config
+-rw-rw-r-- 1 hp   hp      0 Dec  4 14:05 .motd_shown
+-rw-r--r-- 1 hp   hp    807 Nov 22 13:09 .profile
