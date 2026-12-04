@@ -12,7 +12,7 @@
 
 \*\*Specialisation:\*\* Track C — Cybersecurity  
 
-\*\*Mentor:\*\* \[ADD MENTOR NAME]  
+\*\*Mentor:\*\* \Dr Feroz Ahmed 
 
 \*\*GitHub:\*\* https://github.com/sgautam8037
 
