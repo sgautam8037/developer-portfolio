@@ -1,0 +1,30 @@
+==============================================
+        SYSTEM INFORMATION REPORT
+==============================================
+Name       : Gautam Singh
+Roll Number: 2601010123
+echo Date : 4th DECEMBER 2026
+----------------------------------------------
+
+CPU INFORMATION
+----------------------------------------------
+CPU Model:
+                              Intel(R) Core(TM) Ultra 5 125H
+Number of CPU Cores:
+9
+
+MEMORY INFORMATION
+----------------------------------------------
+Total Memory: 11Gi
+Used Memory : 716Mi
+
+TOP 3 PROCESSES BY CPU USAGE
+----------------------------------------------
+    PID COMMAND         %CPU
+      1 systemd          5.1
+    130 networkd-dispat  2.8
+    150 snapd            2.6
+
+==============================================
+Report generated successfully.
+==============================================
