@@ -434,7 +434,7 @@ Progress will be maintained through GitHub commits, coding practice, project doc
 
 
 
-\*\*Official semester subjects:\*\* \[UPDATE AFTER UNIVERSITY SYLLABUS CONFIRMATION]
+\*\*Official semester subjects:\*\* \ Dr Feroz Ahmed
 
 
 
