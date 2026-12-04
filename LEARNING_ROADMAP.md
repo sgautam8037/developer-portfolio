@@ -115,9 +115,8 @@ Build a cybersecurity awareness platform for students.
 
 ## Mentor Plan
 
-**Mentor Name:** [ADD FACULTY MEMBER OR SENIOR STUDENT NAME]
-
-**Department:** [ADD DEPARTMENT]
+**Mentor Name:** Dr Feroz Ahmed
+**Department:** SOET
 
 **Goal:** Seek guidance on cybersecurity projects, certifications, internships and career preparation.
 
